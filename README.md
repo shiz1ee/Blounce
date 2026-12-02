@@ -1,24 +1,42 @@
 ## Blounce 
-A 2D platformer rouge-like game in which we have to get out of the hole. 
+Blounce is a 2D precision platformer where you play as a slime trying to escape a mysterious hole filled with obstacles, traps, and challenging platforms.
 
-## DEMO [click here](https://irongolemm.itch.io/blounce)
+**1st Place Winner— Pune Haven Game Jam**
 
+## DEMO
+[click here](https://irongolemm.itch.io/blounce)
 
 ## Features 
-- music slider, mute button, settings menu.
-- Main menu with play, settings, and quit buttons.
-- Moving platforms which use AnimationPlayer to move.
-- Mushroom which give us high jump.
-- spikes all over the map so we have to be careful.
-- animated Inro.
-- Animated Outro with The end.
+- Three-life system with challenging platforming mechanics.
+- Moving platforms powered by AnimationPlayer.
+- Bouncy mushrooms that provide a jump boost.
+- Spikes and obstacles throughout the map.
+- Real-time timer and death counter.
+- Persistent lifetime death statistics.
+- Main menu with Play, Settings, and Quit buttons.
+- Settings menu with volume control and mute functionality.
+- Animated intro and outro sequences.
+- Custom pixel art and animations.
+
+## Controls
+|||
+|--|--|
+| Key | Action |
+| A / Left Arrow | Move Left |
+| D / Right Arrow | Move Right |
+| Space | Jump |
 
 ## Screenshots
 ![first](screenshots/2.png)
 ![first](screenshots/1.png)
 
 ## Tech Stack
-- Godot 4.5
-- godot shaders
-- all arts made by [blob](https://github.com/Irongolem222)
-- Gd sript
+- Godot 4.7
+- GDScript
+- Godot shaders
+- All artwork created by [blob](https://github.com/Irongolem222)
+
+## Running Locally 
+1. Clone of download this repository
+2. Import project.godot into Godot Engine
+3. Press F6 for the current scene of f5 to launch the game
